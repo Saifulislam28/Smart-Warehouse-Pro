@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+    <record id="action_smart_warehouse_zone" model="ir.actions.act_window">
+        <field name="name">Warehouse Zones</field>
+        <field name="res_model">smart.warehouse.zone</field>
+        <field name="view_mode">list,form,kanban,pivot</field>
+        <field name="search_view_id" ref="view_warehouse_zone_search"/>
+    </record>
+
+        <menuitem id="menu_smart_warehouse_root" name="Smart Warehouse" sequence="5"/>
+        
+        <menuitem id="menu_warehouse_zones" 
+                  name="Warehouse Zones" 
+                  parent="menu_smart_warehouse_root" 
+                  action="action_smart_warehouse_zone" 
+                  sequence="10"/>
+    </data>
+</odoo>

@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_zone_manager,smart.warehouse.zone.manager,model_smart_warehouse_zone,group_warehouse_manager,1,1,1,1
+access_zone_staff,smart.warehouse.zone.staff,model_smart_warehouse_zone,group_warehouse_staff,1,1,1,1
+
+access_wizard_manager,zone.transfer.wizard.manager,model_zone_transfer_wizard,group_warehouse_manager,1,1,1,1
+access_wizard_staff,zone.transfer.wizard.staff,model_zone_transfer_wizard,group_warehouse_staff,1,1,1,1
